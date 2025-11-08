@@ -1,0 +1,140 @@
+Create a complete and visually appealing frontend for my project called Health-Lens, a smart health-tracking web app that helps users monitor their daily health, predict risks early, and allow doctors to view real-time health insights.
+
+Use the MERN stack (React.js for frontend) with Tailwind CSS for modern responsive design and Recharts for health data visualization.
+
+🎯 Overall Objective:
+
+A smart health companion dashboard for users and doctors.
+
+Focus on simplicity, responsiveness, and data visualization.
+
+Frontend should be connected to an Express.js backend API (you can assume endpoints like /api/auth, /api/health, /api/doctor).
+
+🧩 Core Pages & Components:
+
+Navbar.jsx
+
+Responsive navigation bar with app logo “Health-Lens” and links to Home, Dashboard, Doctor Panel, Login, Register.
+
+Sticky on top with blue gradient or soft glassmorphic background.
+
+Home Page (Home.jsx)
+
+Clean hero section with tagline:
+“A Clear View to Better Health.”
+
+Short description of features like symptom tracking, AI predictions, and doctor connectivity.
+
+“Get Started” button leading to Register/Login.
+
+Optional small health-themed illustrations or icons.
+
+Register & Login Pages
+
+Simple, aesthetic forms with Tailwind input boxes and rounded buttons.
+
+Fields: name, email, password, role (patient or doctor).
+
+JWT-ready structure (token stored in localStorage).
+
+Dashboard.jsx (Patient View)
+
+Heading: “Welcome to Your Health Dashboard”.
+
+Includes:
+
+HealthForm.jsx → daily health input form (heart rate, blood pressure, sugar level, symptoms).
+
+Charts.jsx → interactive Recharts line graphs showing vitals over time.
+
+Cards showing quick insights like “Average Heart Rate”, “Last Sugar Reading”, “AI Risk Prediction: Low”.
+
+Clean white background with light-blue accents and soft shadows.
+
+DoctorView.jsx
+
+Panel for doctors to monitor patient summaries.
+
+Table/grid view showing:
+
+Patient name, last update, vitals, predicted risk (Low/Moderate/High).
+
+Each card clickable for more details (optional modal).
+
+Use conditional coloring: red for high risk, green for healthy.
+
+Charts.jsx
+
+Use Recharts to display:
+
+Line chart for heart rate/sugar level over time.
+
+Pie chart for symptom frequency (optional).
+
+Interactive tooltip and legend.
+
+HealthForm.jsx
+
+Simple form with validation and toast message “Data saved successfully!” after submission.
+
+Connect form submission to backend API using Axios POST /api/health/add.
+
+Include reset button and loading spinner.
+
+💄 Design & UI Guidelines:
+
+Color Palette: shades of blue (#1D4ED8), white, and soft gray backgrounds.
+
+Font: “Poppins” or “Inter”.
+
+Rounded corners (2xl), subtle shadows, and hover transitions.
+
+Mobile-friendly responsive layout.
+
+Use icons from Lucide-React (for health stats, profile, logout, etc.).
+
+⚙️ Functionalities:
+
+JWT-based Auth (login/register frontend ready).
+
+Patient can submit daily vitals and see past trends.
+
+Doctor can view multiple patient summaries and health trends.
+
+Graphs auto-update based on latest logs (mock data acceptable).
+
+Toast notifications on successful/failed operations.
+
+🪄 Extra Touches (optional):
+
+Add a loading animation while fetching API data.
+
+Display motivational quote like “Health is the real wealth 💙”.
+
+Add dark mode toggle.
+
+Show “AI-powered Insights” badge on dashboard.
+
+🚀 Tech Stack to Use:
+
+React.js + Tailwind CSS
+
+Recharts (for visualizations)
+
+Axios (for API calls)
+
+React Router DOM (for navigation)
+
+Lucide-React icons
+
+Generate production-ready React code organized in folders:
+
+src/
+├── components/
+├── pages/
+├── App.js
+└── index.js
+
+
+Include dummy sample data for charts so the dashboard looks real even before backend connection.
+Make sure the UI feels modern, minimalistic, and uplifting, matching the healthcare theme.”
