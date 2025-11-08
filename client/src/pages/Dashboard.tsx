@@ -3,7 +3,7 @@ import { useLocation } from "wouter";
 import StatCard from "@/components/StatCard";
 import HealthForm from "@/components/HealthForm";
 import HealthCharts from "@/components/HealthCharts";
-import { Heart, Droplet, Activity, Badge } from "lucide-react";
+import { Heart, Droplet, Activity, BadgeCheck } from "lucide-react";
 
 export default function Dashboard() {
   const [, setLocation] = useLocation();
@@ -65,7 +65,7 @@ export default function Dashboard() {
 
         <div className="mb-8">
           <div className="inline-flex items-center gap-2 bg-gradient-to-r from-primary/10 to-blue-500/10 px-4 py-2 rounded-full border border-primary/20 mb-6">
-            <Badge className="h-4 w-4 text-primary" />
+            <BadgeCheck className="h-4 w-4 text-primary" />
             <span className="text-sm font-medium text-primary" data-testid="text-ai-badge">
               AI-powered Insights
             </span>
